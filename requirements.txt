@@ -1,0 +1,6 @@
+tensorflow==2.15.0
+tensorflow-hub
+Pillow
+numpy
+opencv-python
+gradio
