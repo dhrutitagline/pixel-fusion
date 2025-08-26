@@ -13,7 +13,7 @@ PixelFusion is a Gradio-based web app for artistic neural style transfer using T
 ### 📦 Installation
 
 ```bash
-git clone https://github.com/your-username/.git
+git clone https://github.com/your-username/.git](https://github.com/dhrutitagline/pixel-fusion.git
 cd pixel-fusion
 pip install -r requirements.txt
 ```
