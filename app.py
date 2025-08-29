@@ -109,4 +109,4 @@ interface = gr.Interface(
     article=article
 )
 
-interface.launch(debug=True)
+interface.launch(debug=True,share=True)
